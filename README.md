@@ -6,7 +6,7 @@ By **Guo Jinzheng**, for CISC7204 Practice 09.
 
 During 2022–2024, how are precipitation and temperature associated with recorded Fremont Bridge crossings after adjusting for calendar factors?
 
-**Status: ongoing.** The preliminary analysis and figures are completed; future validation and model refinement remain ongoing. This is a curated portfolio version of the analysis previously uploaded in [my Assignment 01 repository](https://github.com/Guojinzhenguu6/data-science-project). It does not republish the entire assignment or its reports.
+**Status: ongoing.** The preliminary analysis and figures are completed; future validation and model refinement remain ongoing. This repository is the public portfolio version of the individual Assignment 01 Fremont Bridge analysis.
 
 ## Data sources and permission
 
